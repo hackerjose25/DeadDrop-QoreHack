@@ -7,6 +7,7 @@
 Built for **Build Before Q-Day** (QoreChain Developer Fest 2026) on the `qorechain-diana` testnet (EVM chain 9800).
 
 - **Live demo:** https://dead-drop-eta.vercel.app
+- **Demo video:** https://youtu.be/kabUMXnAY3g
 - **Contract:** [`0xae3fac004379519392da56bfd7421ef93246e389`](https://explore.qore.network) (`DeadDrop.sol`)
 
 ## Why
